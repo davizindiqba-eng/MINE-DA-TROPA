@@ -1,0 +1,2 @@
+# MINE-DA-TROPA
+VC DA KU
